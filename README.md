@@ -61,6 +61,12 @@ A collection of key datasets and benchmarks crucial for training and evaluating 
 
 A curated list of essential software, libraries, and frameworks for working with SVGs, from manual editing to programmatic manipulation and optimization.
 
+### 🪄 SVG Generation & Vectorization
+
+Tools for generating SVGs from text and converting raster images into vector graphics.
+
+- [SVGMaker](https://svgmaker.io/): A freemium AI platform for text-to-SVG generation, image vectorization, and interactive SVG editing, with API and MCP integration.
+
 ### ✒️ SVG Editors & Viewers
 
 For creating, viewing, and manually editing vector graphics.
@@ -68,7 +74,6 @@ For creating, viewing, and manually editing vector graphics.
 - [Inkscape](https://inkscape.org/): A powerful, free and open-source vector graphics editor that uses SVG as its native format.
 - [Figma](https://www.figma.com/): A collaborative interface design tool with excellent support for vector editing and SVG export.
 - [Online Editor](http://editor.method.ac/): A simple and clean open-source vector editor that runs in the browser.
-- [SVGMaker](https://svgmaker.io/): AI SVG generator, converter and editor that runs in the browser.
 
 ### ⚙️ SVG Optimization
 
