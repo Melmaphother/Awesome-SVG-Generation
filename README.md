@@ -66,6 +66,7 @@ A curated list of essential software, libraries, and frameworks for working with
 Tools for generating SVGs from text and converting raster images into vector graphics.
 
 - [SVGMaker](https://svgmaker.io/): A freemium AI platform for text-to-SVG generation, image vectorization, and interactive SVG editing, with API and MCP integration.
+- [CutReady](https://cutready.site/layered-svg-converter): A browser-based raster vectorization tool with free local tracing and color-layered SVG export for laser cutting and vinyl crafting.
 
 ### ✒️ SVG Editors & Viewers
 
@@ -74,7 +75,6 @@ For creating, viewing, and manually editing vector graphics.
 - [Inkscape](https://inkscape.org/): A powerful, free and open-source vector graphics editor that uses SVG as its native format.
 - [Figma](https://www.figma.com/): A collaborative interface design tool with excellent support for vector editing and SVG export.
 - [Online Editor](http://editor.method.ac/): A simple and clean open-source vector editor that runs in the browser.
-- [CutReady](https://cutready.site/layered-svg-converter): A browser tool for tracing raster artwork into separate SVG color layers.
 
 ### ⚙️ SVG Optimization
 
