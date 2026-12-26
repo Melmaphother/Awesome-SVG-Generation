@@ -67,6 +67,7 @@ Tools for generating SVGs from text and converting raster images into vector gra
 
 - [SVGMaker](https://svgmaker.io/): A freemium AI platform for text-to-SVG generation, image vectorization, and interactive SVG editing, with API and MCP integration.
 - [CutReady](https://cutready.site/layered-svg-converter): A browser-based raster vectorization tool with free local tracing and color-layered SVG export for laser cutting and vinyl crafting.
+- [Free Bubble Letters](https://freebubbleletters.org/): A free browser-based text-to-SVG lettering generator with 3 bubble fonts, outline/filled color styles, and layered SVG export for Cricut and Silhouette.
 
 ### ✒️ SVG Editors & Viewers
 
