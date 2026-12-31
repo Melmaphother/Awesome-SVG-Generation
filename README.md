@@ -105,6 +105,7 @@ For web-based rendering, interaction, and animation.
 - [gsap](https://gsap.com/): A professional-grade animation library for the modern web, with robust support for SVG animation.
 - [svgjs](https://svgjs.dev/): A lightweight library for manipulating and animating SVG with a clean, concise syntax.
 - [Vivus.js](https://github.com/maxwellito/vivus): A lightweight, dependency-free JavaScript class that gives SVGs the appearance of being drawn.
+- [DESIGN:OS SVG Animation](https://github.com/jangtrinh/design-os-svg-animation): A free deterministic vector animation pipeline for AI coding agents that exports 1080p video at 60 fps. Source-available under PolyForm Shield 1.0.0.
 
 ## 🤝 Contributing
 
